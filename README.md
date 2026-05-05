@@ -58,7 +58,8 @@ Esta estructura permite una organización clara y facilita la carga automática 
 ## Pruebas de ejecución
 
 <p align="center">
-  <img src="Images/autoload.png" 
+    <img src="Images/autoload.png">
+    <img src="Images/ejecucion_autoload.png">
 </p>
 
 ## Conclusiones Técnicas
